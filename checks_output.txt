@@ -1,0 +1,46 @@
+1. Reproduced cells per column, and the differing rows
+   column B: 254 of 301 reproduced; 47 differ, 42 of them by more than 1 intensity unit
+   column C: 233 of 301 reproduced; 68 differ, 64 of them by more than 1 intensity unit
+   column E: 239 of 301 reproduced; 62 differ, 58 of them by more than 1 intensity unit
+   column F: 255 of 301 reproduced; 46 differ, 42 of them by more than 1 intensity unit
+2. Wavelengths (nm) at which at least 3 of the 4 columns differ from the generated noise
+   [426, 427, 428, 429, 430, 431, 432, 433, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 615]
+3. Published minus generated at 426-433 nm (the peak region)
+   column B: published - generated at 426..433 nm = -5.3, 23.2, 77.7, 194.6, 328.1, 248.0, 153.8, 39.5
+   column C: published - generated at 426..433 nm = 18.4, 141.1, 300.2, 472.9, 624.1, 477.3, 308.2, 155.0
+   column E: published - generated at 426..433 nm = 8.9, 49.2, 175.6, 283.5, 412.6, 317.5, 193.0, 74.1
+   column F: published - generated at 426..433 nm = -8.8, 8.0, 73.6, 144.9, 228.8, 167.9, 80.7, 25.4
+4. Wavelength of the maximum of each series (Fig. 5a columns B-G), and of Fig. 5b columns J-O
+   5a: {'B': 430, 'C': 430, 'D': 430, 'E': 430, 'F': 430, 'G': 430}
+   5b: {'J': 400, 'K': 410, 'L': 420, 'M': 430, 'N': 440, 'O': 450}
+   (the text: 'excited by a 1 W 860 nm laser'; 430 nm is half of 860 nm)
+5. Peak heights and the ratios the text quotes
+   maxima: {'B': 322.532, 'C': 628.065, 'D': 1155.21, 'E': 405.123, 'F': 223.035, 'G': 38.7514}
+   D / F = 5.1795   (text: 'an enhancement of 5.18 times compared to S-InSb')
+   D / G = 29.8108   (text: '29.71 times compared to the standard sample Y-cut quartz'; which column is the quartz is not stated)
+6. Fig. 5b column M against Fig. 5a column D
+   identical in 301 of 301 rows
+7. Values outside [-10, 10]
+   column B: 18 published values outside [-10, 10]; 0 of them are reproduced cells (the generated noise cannot leave the range)
+   column C: 22 published values outside [-10, 10]; 0 of them are reproduced cells (the generated noise cannot leave the range)
+   column E: 19 published values outside [-10, 10]; 0 of them are reproduced cells (the generated noise cannot leave the range)
+   column F: 12 published values outside [-10, 10]; 0 of them are reproduced cells (the generated noise cannot leave the range)
+   range of the 981 reproduced values: -9.99168 .. 9.97158
+8. The columns not reproduced (D, G in Fig. 5a; J-O in Fig. 5b): best consistent stream offset
+   5a B: 94 % of values within +-10; best offset  1654 matches 254 of 301 cells
+   5a C: 93 % of values within +-10; best offset  1253 matches 233 of 301 cells
+   5a E: 94 % of values within +-10; best offset  2857 matches 239 of 301 cells
+   5a F: 96 % of values within +-10; best offset  2456 matches 255 of 301 cells
+   5a D: 94 % of values within +-10; best offset   813 matches   1 of 301 cells   (chance level: no offset reproduces it)
+   5a G: 91 % of values within +-10; best offset 11502 matches   1 of 301 cells   (chance level: no offset reproduces it)
+   5b J: 92 % of values within +-10; best offset 12435 matches   1 of 301 cells   (chance level: no offset reproduces it)
+   5b K: 92 % of values within +-10; best offset   919 matches   1 of 301 cells   (chance level: no offset reproduces it)
+   5b L: 91 % of values within +-10; best offset 13531 matches   1 of 301 cells   (chance level: no offset reproduces it)
+   5b M: 94 % of values within +-10; best offset   813 matches   1 of 301 cells   (chance level: no offset reproduces it)
+   5b N: 93 % of values within +-10; best offset  4286 matches   1 of 301 cells   (chance level: no offset reproduces it)
+   5b O: 93 % of values within +-10; best offset  3955 matches   1 of 301 cells   (chance level: no offset reproduces it)
+   offsets that continue the 401-draw spacing: 2055 (column D) and 3258 (column G):
+   column D: 0 of 301 cells equal noise[2055:2356]
+   column G: 0 of 301 cells equal noise[3258:3559]
+9. Fig. 5c: log-log slope of SHG intensity against power (text: 'The slope of ≈2 mW−1 in the linear fit of the logarithm plot')
+   10 points, slope = 1.783
