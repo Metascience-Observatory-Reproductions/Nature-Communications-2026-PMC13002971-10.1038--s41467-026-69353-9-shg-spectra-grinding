@@ -103,7 +103,7 @@ Full output in `checks_output.txt`.
 ## Open checks
 
 - Raw instrument files and Supplementary Table 9 (the enhancement factors) are not part of the source data; the data are "available from the corresponding authors upon request".
-- Other sheets of the workbook were screened by `rngdetect` (`screen/screen_findings.v2.json`, `screen_run_meta.json`); only Fig. 5 was flagged. This repository does not examine them further.
+- Other sheets of the workbook were screened by `rngdetect` (`screen/screen_findings.v2.json`); only Fig. 5 was flagged. This repository does not examine them further.
 - No earlier version (preprint, thesis) of this work was searched for.
 
 ## Status
